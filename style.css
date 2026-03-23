@@ -28,3 +28,9 @@
     display: grid;
     grid-template: repeat(30,1fr) / repeat(30,1fr);
 }
+.food{
+    background-color: red;
+}
+.snake-head{
+    background-color: aqua;
+}
